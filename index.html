@@ -1,0 +1,213 @@
+<!DOCTYPE html> <!-- Tells us this documet written in HTML5               -->
+<html lang="en"> <!-- language - eng -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaishnavi | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <!-- heading and navigation bar -->
+    <header>
+        <div class="container">
+            <h1>My portfolio</h1>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- The Hamburger Menu Button 
+            This button will be hidden on desktops and shown on smaller screens. -->
+            <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- This is the HTML structure for our theme switcher. -->
+            <div class="theme-switcher">
+                <label for="theme-toggle" class="switch-label">
+                    <input type="checkbox" id="theme-toggle" class="switch-checkbox"
+                        aria-label="Toggle theme between light and dark">
+
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <!-- hero section short info about me who i am -->
+    <section id="hero">
+        <div class="container">
+
+            <div class="hero-content">
+
+                <div class="hero-text">
+                    <h1>Hi, I'm Vaishnavi Kumari</h1>
+                    <p class="hero-subtitle">
+                        BCA Student & Aspiring Web Developer
+                    </p>
+
+                    <p>I love building modern, responsive websites and learning new web technologies.</p>
+                </div>
+
+                <div class="hero-image">
+                    <img src="Images\profile-picture.jpg" alt="A professional headshot of Vaishnavi Kumari">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- detailed info about me what i am doing -->
+    <section id="about">
+        <div class="container">
+
+            <h2>About me</h2>
+
+            <!-- image section -->
+            <div class="about-content">
+
+                <div class="about-text">
+                    <p>
+                        Hello! I'm <strong>Vaishnavi Kumari</strong>, a dedicated student pursuing my <strong>Bachelor
+                            of Computer Applications (BCA)</strong> at <strong>Gopal Narayan Singh University,
+                            Jamuhar</strong>.
+                    </p>
+                    <p>
+                        During my studies, I have learned core programming languages such as <strong>C</strong>,
+                        <strong>C++</strong>, <strong>Java</strong>, and <strong>Python</strong>. These subjects have
+                        helped me build a strong foundation in computer science and logical problem-solving.
+                        I am deeply interested in <strong>Web Development</strong> and currently learning
+                        <strong>Frontend</strong>, and <strong>Backend technologies</strong> to create responsive and
+                        user-friendly websites. I enjoy building small projects that help me apply my knowledge and
+                        continue improving my skills day by day.
+                    </p>
+                    <p>
+                        I have a strong passion for <strong>art and drawing</strong>. This isn't just a hobby; it helps
+                        me stay creative and gives me a unique perspective on design and user experience.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- projects section -->
+    <section id="projects">
+
+        <div class="container"></div>
+
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+
+            <!-- <div class="project-card">
+
+                <img src="Images\portfolio-backgound.jpg" alt="A screenshot of Project" class="project-image">
+                <div class="project-info">
+                    <h3>Portfolio Website </h3>
+                    <p>
+                        Designed and developed a fully responsive personal portfolio website showcasing projects and
+                        skills. Implemented modern UI/UX principles with clean layout and smooth navigation. Deployed
+                        the website ensuring cross-browser compatibility and mobile responsiveness
+                    </p>
+                </div>
+                <div class="project-links">
+                    <a href="#" target="_blank">Live Demo</a>
+                    <a href="#" target="_blank">View Code</a>
+                </div>
+            </div>
+
+            
+            <div class="project-card">
+
+                <img src="Images\portfolio-backgound.jpg" alt="A screenshot of Project" class="project-image">
+
+                <div class="project-info">
+                    <h3>To-Do List Application</h3>
+                    <p>
+                        Developed a dynamic task management application to track and organize daily tasks. Implemented
+                        features including add, edit, delete, and mark tasks as complete. Utilized DOM manipulation and
+                        local storage for persistent data management
+                    </p>
+                </div>
+                <div class="project-links">
+                    <a href="#" target="_blank">Live Demo</a>
+                    <a href="#" target="_blank">View Code</a>
+                </div>
+            </div>
+
+            
+            <div class="project-card">
+                <img src="Images\portfolio-backgound.jpg" alt="A screenshot of Project" class="project-image">
+
+                <div class="project-info">
+                    <h3>Web-based Calculator </h3>
+                    <p>
+                        Built an interactive calculator application supporting basic arithmetic operations. Implemented
+                        event-driven programming using JavaScript for real-time calculations. Created an intuitive user
+                        interface with responsive design principles
+
+                    </p>
+                </div>
+                <div class="project-links">
+                    <a href="#" target="_blank">Live Demo</a>
+                    <a href="#" target="_blank">View Code</a>
+                </div>
+            </div> -->
+        </div>
+
+    </section>
+
+    <!-- contact section -->
+    <section id="contact">
+
+        <div class="container">
+            <h2>Contact me</h2>
+
+            <form id="contact-form" action="https://formspree.io/f/xlgnwykg" method="post">
+
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Your email" required>
+
+                <label for="message">Message</label>
+                <textarea name="message" id="message" rows="5" placeholder="Your message" required></textarea>
+
+                <!-- This container will be used by JavaScript to display success or error messages
+                   to the user after a form submission attempt -->
+                <div id="form-status">
+
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- end section -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Vaishnavi Kumari. All Right Reserved.</p>
+
+            <ul>
+                <li><a href="https://www.linkedin.com/in/vaishnavi-kumari-a9b54b350" target="_blank"
+                        rel="noopener noreferrer" aria-label="Connect with me on LinkedIn">LinkedIn <i
+                            class="fab fa-github"></i></a></li>
+                <li><a href="https://github.com/VaishnaviKumariGupta" target="_blank" rel="noopener noreferrer"
+                        aria-label="View my profile on GitHub">GitHub <i class="fab fa-github"></i></a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+
+</html>
