@@ -9,11 +9,11 @@ const projects = [
   },
 
   {
-    title: "Personal Portfolio with theme switcher (This Website!)",
-    description: "I designed and developed a fully responsive personal portfolio to showcase my skills and projects. A key feature is the dynamic theme switcher, allowing users to toggle between light and dark modes for a personalized viewing experience. I also integrated a functional contact form that handles message submissions seamlessly, ensuring visitors and recruiters can reach out to me directly.",
-    imageUrl: "Images/portfolio.png",
-    liveUrl: "",
-    codeUrl: ""
+    title: "Static Recipe Collection",
+    description: "A fully static recipe collection website built from scratch using semantic HTML and CSS. The site features a clean, browsable layout organized across multiple pages — including categorized sections for Appetizers, Main Courses, and Desserts. It showcases skills in multi-page site structure, responsive design, image handling, and consistent UI styling without any frameworks or JavaScript.",
+    imageUrl: "Images/recipe-project.png",
+    liveUrl: "https://static-recipecollection.netlify.app/",
+    codeUrl: "https://github.com/VaishnaviKumariGupta/personal-portfolio-website"
   },
 
   {
@@ -21,7 +21,7 @@ const projects = [
     description: "Designed and built a responsive task management application to help users organize their daily activities efficiently. This project utilizes HTML for structure, CSS for a clean, modern interface, and JavaScript for dynamic functionality. Key features include adding new tasks, marking items as completed, and deleting tasks dynamically without reloading the page.",
     imageUrl: "Images/to-do-project.png",
     liveUrl: "https://to-do-app-xhdk.onrender.com/",
-    codeUrl: "https://github.com/VaishnaviKumariGupta/ToDo-List"
+    codeUrl: "https://github.com/VaishnaviKumariGupta/static-recipe-collection"
   }
 ];
 
